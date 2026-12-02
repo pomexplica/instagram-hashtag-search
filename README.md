@@ -93,7 +93,7 @@ Run it from the Apify API, any of the Apify client libraries, or call it as an H
 
 ## FAQ
 
-**Is it legal to scrape Instagram hashtags?** The Actor only reads public posts that anyone can see without logging in. If your use involves personal data, check the rules that apply to you.
+**Is it legal to scrape Instagram hashtags?** Web scraping is legal if you are extracting publicly available data. The Actor only reads public posts that anyone can see without logging in. If your use involves personal data, check the rules that apply to you.
 
 **Why fewer than `resultsLimit` posts?** Term pages show up to 12 top posts. Ask for a broad topic (it may open a category page with up to 60) or add related keywords from the free keyword item.
 
